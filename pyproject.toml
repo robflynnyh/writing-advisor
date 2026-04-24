@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "writing-advisor"
+version = "0.1.0"
+description = "Standalone Codex-exec writing advisor for thesis reference sweeps"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+writing-advisor = "writing_advisor.cli:main"
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]

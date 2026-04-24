@@ -1,0 +1,22 @@
+{
+  "thesis_dir": "/exp/exp4/acp21rjf/RobFlynn_Thesis/Thesis",
+  "advisor_subdir": "writing-advisor",
+  "loop": {
+    "interval_seconds": 3600,
+    "max_iterations": 0,
+    "random_seed": null
+  },
+  "codex": {
+    "command": "/home/acp21rjf/.npm-global/bin/codex",
+    "model": null,
+    "discovery_timeout_seconds": 300,
+    "selection_timeout_seconds": 300,
+    "reference_timeout_seconds": 420
+  },
+  "discovery": {
+    "source_globs": [
+      "sections/*.tex",
+      "chapters/*.tex"
+    ]
+  }
+}
